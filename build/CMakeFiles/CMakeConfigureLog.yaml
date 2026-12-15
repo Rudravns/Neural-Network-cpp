@@ -3156,3 +3156,248 @@ events:
         - "C:/Users/kumar1272/cpp/mingw64"
         - "C:/Program Files (x86)/neural_network_cpp"
 ...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython/Support.cmake:2631 (find_program)"
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython3.cmake:699 (include)"
+      - "CMakeLists.txt:8 (find_package)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE_DEBUG"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.13_d"
+      - "python3_d"
+      - "python_d"
+    candidate_directories:
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/"
+    searched_directories:
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python3.13_d.com"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python3.13_d.exe"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python3.13_d"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python3_d.com"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python3_d.exe"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python3_d"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python_d.com"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python_d.exe"
+      - "C:/Users/kumar1272/AppData/Local/Microsoft/WindowsApps/python_d"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\Common Files\\Netop\\"
+        - "C:\\Program Files (x86)\\Netop\\Vision\\XL\\"
+        - "C:\\Users\\kumar1272\\cpp\\mingw64\\bin"
+        - "C:\\Users\\kumar1272\\dotnet10"
+        - "C:\\Users\\kumar1272\\dotnet9"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.19.0-win-x64"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\.dotnet\\tools"
+        - "%USERPROFILE%\\dotnet9"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@vscode\\ripgrep-universal\\bin\\win32-x64"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@microsoft\\copilot-sdk-win32-x64\\ripgrep\\bin\\win32-x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/neural_network_cpp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/kumar1272/cpp/mingw64"
+        - "C:/Program Files (x86)/neural_network_cpp"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython/Support.cmake:3399 (find_library)"
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython3.cmake:699 (include)"
+      - "CMakeLists.txt:8 (find_package)"
+    mode: "library"
+    variable: "_Python3_LIBRARY_RELEASE"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python313"
+      - "python3.13"
+    candidate_directories:
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/lib/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/libs/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/lib/python3.13/config-3.13/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/"
+    searched_directories:
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/lib/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/lib/"
+    found: "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/libs/python313.lib"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\Common Files\\Netop\\"
+        - "C:\\Program Files (x86)\\Netop\\Vision\\XL\\"
+        - "C:\\Users\\kumar1272\\cpp\\mingw64\\bin"
+        - "C:\\Users\\kumar1272\\dotnet10"
+        - "C:\\Users\\kumar1272\\dotnet9"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.19.0-win-x64"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\.dotnet\\tools"
+        - "%USERPROFILE%\\dotnet9"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@vscode\\ripgrep-universal\\bin\\win32-x64"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@microsoft\\copilot-sdk-win32-x64\\ripgrep\\bin\\win32-x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/neural_network_cpp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/kumar1272/cpp/mingw64"
+        - "C:/Program Files (x86)/neural_network_cpp"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/neural_network_cpp/bin"
+        - "C:/Users/kumar1272/cpp/mingw64/bin"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython/Support.cmake:3595 (find_library)"
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython3.cmake:699 (include)"
+      - "CMakeLists.txt:8 (find_package)"
+    mode: "library"
+    variable: "_Python3_LIBRARY_DEBUG"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python313_d"
+    candidate_directories:
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/libs/"
+    searched_directories:
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/libs/"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\Common Files\\Netop\\"
+        - "C:\\Program Files (x86)\\Netop\\Vision\\XL\\"
+        - "C:\\Users\\kumar1272\\cpp\\mingw64\\bin"
+        - "C:\\Users\\kumar1272\\dotnet10"
+        - "C:\\Users\\kumar1272\\dotnet9"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.19.0-win-x64"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\.dotnet\\tools"
+        - "%USERPROFILE%\\dotnet9"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@vscode\\ripgrep-universal\\bin\\win32-x64"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@microsoft\\copilot-sdk-win32-x64\\ripgrep\\bin\\win32-x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/neural_network_cpp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/kumar1272/cpp/mingw64"
+        - "C:/Program Files (x86)/neural_network_cpp"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/neural_network_cpp/bin"
+        - "C:/Users/kumar1272/cpp/mingw64/bin"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython/Support.cmake:3934 (find_path)"
+      - "C:/Users/kumar1272/cpp/mingw64/share/cmake-4.4/Modules/FindPython3.cmake:699 (include)"
+      - "CMakeLists.txt:8 (find_package)"
+    mode: "path"
+    variable: "_Python3_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "Python.h"
+    candidate_directories:
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/Include/"
+    found: "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0/Include/"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\Common Files\\Netop\\"
+        - "C:\\Program Files (x86)\\Netop\\Vision\\XL\\"
+        - "C:\\Users\\kumar1272\\cpp\\mingw64\\bin"
+        - "C:\\Users\\kumar1272\\dotnet10"
+        - "C:\\Users\\kumar1272\\dotnet9"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.19.0-win-x64"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\kumar1272\\.dotnet\\tools"
+        - "%USERPROFILE%\\dotnet9"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@vscode\\ripgrep-universal\\bin\\win32-x64"
+        - "c:\\Users\\kumar1272\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\20d998eddb\\resources\\app\\node_modules.asar.unpacked\\@microsoft\\copilot-sdk-win32-x64\\ripgrep\\bin\\win32-x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/neural_network_cpp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Users/kumar1272/cpp/mingw64"
+        - "C:/Program Files (x86)/neural_network_cpp"
+...

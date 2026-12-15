@@ -66,5 +66,5 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/neural_network_cpp.dir/DependInfo.cmake"
+  "CMakeFiles/_native.dir/DependInfo.cmake"
   )

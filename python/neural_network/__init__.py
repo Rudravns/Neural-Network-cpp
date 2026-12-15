@@ -7,20 +7,23 @@ from .exceptions import (
     NeuralNetworkError,
     ShapeError,
 )
+from .matrix import Matrix
 from .model import Model
 from .optimizers import Adam, AdamW, SGD
 
+ 
 __all__ = [
     "Adam",
     "AdamW",
     "ConfigurationError",
     "DatasetFormatError",
-    "Model",
     "NativeModuleError",
-    "NNConfig",
     "NeuralNetworkError",
-    "SGD",
+    "NNConfig",
+    "Matrix",
+    "Model",
     "ShapeError",
+    "SGD",
     "load_mnist",
     "load_mnist_images",
     "load_mnist_labels",

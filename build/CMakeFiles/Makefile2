@@ -62,11 +62,11 @@ CMAKE_BINARY_DIR = "C:\Users\kumar1272\Neural Network c++\build"
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/neural_network_cpp.dir/all
+all: CMakeFiles/_native.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/neural_network_cpp.dir/codegen
+codegen: CMakeFiles/_native.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -74,40 +74,40 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/neural_network_cpp.dir/clean
+clean: CMakeFiles/_native.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/neural_network_cpp.dir
+# Target rules for target CMakeFiles/_native.dir
 
 # All Build rule for target.
-CMakeFiles/neural_network_cpp.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kumar1272\Neural Network c++\build\CMakeFiles" --progress-num=1,2,3,4 "Built target neural_network_cpp"
-.PHONY : CMakeFiles/neural_network_cpp.dir/all
+CMakeFiles/_native.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kumar1272\Neural Network c++\build\CMakeFiles" --progress-num=1,2,3,4 "Built target _native"
+.PHONY : CMakeFiles/_native.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/neural_network_cpp.dir/rule: cmake_check_build_system
+CMakeFiles/_native.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\kumar1272\Neural Network c++\build\CMakeFiles" 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/neural_network_cpp.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/_native.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\kumar1272\Neural Network c++\build\CMakeFiles" 0
-.PHONY : CMakeFiles/neural_network_cpp.dir/rule
+.PHONY : CMakeFiles/_native.dir/rule
 
 # Convenience name for target.
-neural_network_cpp: CMakeFiles/neural_network_cpp.dir/rule
-.PHONY : neural_network_cpp
+_native: CMakeFiles/_native.dir/rule
+.PHONY : _native
 
 # codegen rule for target.
-CMakeFiles/neural_network_cpp.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kumar1272\Neural Network c++\build\CMakeFiles" --progress-num=1,2,3,4 "Finished codegen for target neural_network_cpp"
-.PHONY : CMakeFiles/neural_network_cpp.dir/codegen
+CMakeFiles/_native.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\kumar1272\Neural Network c++\build\CMakeFiles" --progress-num=1,2,3,4 "Finished codegen for target _native"
+.PHONY : CMakeFiles/_native.dir/codegen
 
 # clean rule for target.
-CMakeFiles/neural_network_cpp.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/clean
-.PHONY : CMakeFiles/neural_network_cpp.dir/clean
+CMakeFiles/_native.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/clean
+.PHONY : CMakeFiles/_native.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

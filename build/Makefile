@@ -116,89 +116,89 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named neural_network_cpp
+# Target rules for targets named _native
 
 # Build rule for target.
-neural_network_cpp: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 neural_network_cpp
-.PHONY : neural_network_cpp
+_native: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 _native
+.PHONY : _native
 
 # fast build rule for target.
-neural_network_cpp/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/build
-.PHONY : neural_network_cpp/fast
+_native/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/build
+.PHONY : _native/fast
 
-src/cpp/MATH/matrix.obj: src/cpp/MATH/matrix.cpp.obj
-.PHONY : src/cpp/MATH/matrix.obj
-
-# target to build an object file
-src/cpp/MATH/matrix.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/MATH/matrix.cpp.obj
-.PHONY : src/cpp/MATH/matrix.cpp.obj
-
-src/cpp/MATH/matrix.i: src/cpp/MATH/matrix.cpp.i
-.PHONY : src/cpp/MATH/matrix.i
-
-# target to preprocess a source file
-src/cpp/MATH/matrix.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/MATH/matrix.cpp.i
-.PHONY : src/cpp/MATH/matrix.cpp.i
-
-src/cpp/MATH/matrix.s: src/cpp/MATH/matrix.cpp.s
-.PHONY : src/cpp/MATH/matrix.s
-
-# target to generate assembly for a file
-src/cpp/MATH/matrix.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/MATH/matrix.cpp.s
-.PHONY : src/cpp/MATH/matrix.cpp.s
-
-src/cpp/Model/model.obj: src/cpp/Model/model.cpp.obj
-.PHONY : src/cpp/Model/model.obj
+cpp/bindings.obj: cpp/bindings.cpp.obj
+.PHONY : cpp/bindings.obj
 
 # target to build an object file
-src/cpp/Model/model.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/Model/model.cpp.obj
-.PHONY : src/cpp/Model/model.cpp.obj
+cpp/bindings.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/bindings.cpp.obj
+.PHONY : cpp/bindings.cpp.obj
 
-src/cpp/Model/model.i: src/cpp/Model/model.cpp.i
-.PHONY : src/cpp/Model/model.i
+cpp/bindings.i: cpp/bindings.cpp.i
+.PHONY : cpp/bindings.i
 
 # target to preprocess a source file
-src/cpp/Model/model.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/Model/model.cpp.i
-.PHONY : src/cpp/Model/model.cpp.i
+cpp/bindings.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/bindings.cpp.i
+.PHONY : cpp/bindings.cpp.i
 
-src/cpp/Model/model.s: src/cpp/Model/model.cpp.s
-.PHONY : src/cpp/Model/model.s
+cpp/bindings.s: cpp/bindings.cpp.s
+.PHONY : cpp/bindings.s
 
 # target to generate assembly for a file
-src/cpp/Model/model.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/Model/model.cpp.s
-.PHONY : src/cpp/Model/model.cpp.s
+cpp/bindings.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/bindings.cpp.s
+.PHONY : cpp/bindings.cpp.s
 
-src/cpp/python_module.obj: src/cpp/python_module.cpp.obj
-.PHONY : src/cpp/python_module.obj
+cpp/src/matrix.obj: cpp/src/matrix.cpp.obj
+.PHONY : cpp/src/matrix.obj
 
 # target to build an object file
-src/cpp/python_module.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/python_module.cpp.obj
-.PHONY : src/cpp/python_module.cpp.obj
+cpp/src/matrix.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/src/matrix.cpp.obj
+.PHONY : cpp/src/matrix.cpp.obj
 
-src/cpp/python_module.i: src/cpp/python_module.cpp.i
-.PHONY : src/cpp/python_module.i
+cpp/src/matrix.i: cpp/src/matrix.cpp.i
+.PHONY : cpp/src/matrix.i
 
 # target to preprocess a source file
-src/cpp/python_module.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/python_module.cpp.i
-.PHONY : src/cpp/python_module.cpp.i
+cpp/src/matrix.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/src/matrix.cpp.i
+.PHONY : cpp/src/matrix.cpp.i
 
-src/cpp/python_module.s: src/cpp/python_module.cpp.s
-.PHONY : src/cpp/python_module.s
+cpp/src/matrix.s: cpp/src/matrix.cpp.s
+.PHONY : cpp/src/matrix.s
 
 # target to generate assembly for a file
-src/cpp/python_module.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\neural_network_cpp.dir\build.make CMakeFiles/neural_network_cpp.dir/src/cpp/python_module.cpp.s
-.PHONY : src/cpp/python_module.cpp.s
+cpp/src/matrix.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/src/matrix.cpp.s
+.PHONY : cpp/src/matrix.cpp.s
+
+cpp/src/model.obj: cpp/src/model.cpp.obj
+.PHONY : cpp/src/model.obj
+
+# target to build an object file
+cpp/src/model.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/src/model.cpp.obj
+.PHONY : cpp/src/model.cpp.obj
+
+cpp/src/model.i: cpp/src/model.cpp.i
+.PHONY : cpp/src/model.i
+
+# target to preprocess a source file
+cpp/src/model.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/src/model.cpp.i
+.PHONY : cpp/src/model.cpp.i
+
+cpp/src/model.s: cpp/src/model.cpp.s
+.PHONY : cpp/src/model.s
+
+# target to generate assembly for a file
+cpp/src/model.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\_native.dir\build.make CMakeFiles/_native.dir/cpp/src/model.cpp.s
+.PHONY : cpp/src/model.cpp.s
 
 # Help Target
 help:
@@ -208,16 +208,16 @@ help:
 	@echo ... depend
 	@echo ... edit_cache
 	@echo ... rebuild_cache
-	@echo ... neural_network_cpp
-	@echo ... src/cpp/MATH/matrix.obj
-	@echo ... src/cpp/MATH/matrix.i
-	@echo ... src/cpp/MATH/matrix.s
-	@echo ... src/cpp/Model/model.obj
-	@echo ... src/cpp/Model/model.i
-	@echo ... src/cpp/Model/model.s
-	@echo ... src/cpp/python_module.obj
-	@echo ... src/cpp/python_module.i
-	@echo ... src/cpp/python_module.s
+	@echo ... _native
+	@echo ... cpp/bindings.obj
+	@echo ... cpp/bindings.i
+	@echo ... cpp/bindings.s
+	@echo ... cpp/src/matrix.obj
+	@echo ... cpp/src/matrix.i
+	@echo ... cpp/src/matrix.s
+	@echo ... cpp/src/model.obj
+	@echo ... cpp/src/model.i
+	@echo ... cpp/src/model.s
 .PHONY : help
 
 
