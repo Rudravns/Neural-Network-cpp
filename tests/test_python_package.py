@@ -15,12 +15,20 @@ from neural_network import (
     DatasetFormatError,
     Model,
     NNConfig,
+    NativeModuleError,
     SGD,
     ShapeError,
     load_mnist_images,
     load_mnist_labels,
 )
-from neural_network.model import _native
+from neural_network.native import require_native
+
+try:
+    require_native()
+except NativeModuleError:
+    NATIVE_EXTENSION_AVAILABLE = False
+else:
+    NATIVE_EXTENSION_AVAILABLE = True
 
 
 class ConfigTests(unittest.TestCase):
@@ -47,7 +55,9 @@ class OptimizerTests(unittest.TestCase):
         self.assertLess(parameter[0], 2.0)
 
 
-@unittest.skipIf(_native is None, "build the native extension to test Model")
+@unittest.skipUnless(
+    NATIVE_EXTENSION_AVAILABLE, "build the native extension to test native wrappers"
+)
 class ModelTests(unittest.TestCase):
     def test_forward_returns_one_output_row_per_input(self):
         model = Model(
@@ -69,6 +79,19 @@ class ModelTests(unittest.TestCase):
         config.input_size = 0
         with self.assertRaises(ConfigurationError):
             Model(config)
+
+
+@unittest.skipUnless(
+    NATIVE_EXTENSION_AVAILABLE, "build the native extension to test native wrappers"
+)
+class MatrixTests(unittest.TestCase):
+    def test_transpose_returns_a_transposed_copy(self):
+        from neural_network import Matrix
+
+        matrix = Matrix(2, 3, [[1.0, 2.0, 3.0], [4.0, 5.0, 6.0]])
+        transposed = matrix.transpose()
+        self.assertEqual(transposed.data, [[1.0, 4.0], [2.0, 5.0], [3.0, 6.0]])
+        self.assertEqual(matrix.data, [[1.0, 2.0, 3.0], [4.0, 5.0, 6.0]])
 
 
 class DatasetTests(unittest.TestCase):

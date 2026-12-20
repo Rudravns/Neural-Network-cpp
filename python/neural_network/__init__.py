@@ -1,4 +1,5 @@
 from .config import NNConfig
+from .matrix import Matrix
 from .datasets import load_mnist, load_mnist_images, load_mnist_labels
 from .exceptions import (
     ConfigurationError,
@@ -13,15 +14,16 @@ from .optimizers import Adam, AdamW, SGD
 __all__ = [
     "Adam",
     "AdamW",
-    "ConfigurationError",
-    "DatasetFormatError",
-    "Model",
-    "NativeModuleError",
     "NNConfig",
-    "NeuralNetworkError",
+    "Model",
+    "Matrix",
     "SGD",
-    "ShapeError",
     "load_mnist",
     "load_mnist_images",
     "load_mnist_labels",
+    "ConfigurationError",
+    "DatasetFormatError",
+    "NativeModuleError",
+    "NeuralNetworkError",
+    "ShapeError",
 ]

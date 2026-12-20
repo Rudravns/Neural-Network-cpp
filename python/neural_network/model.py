@@ -1,49 +1,119 @@
-from __future__ import annotations
 
-from dataclasses import fields
-from typing import Sequence
+from __future__ import annotations
 
 import numpy as np
 
 from .config import NNConfig
-from .exceptions import NativeModuleError, ShapeError
+from .exceptions import NeuralNetworkError, ShapeError
+from .native import require_native
 
-try:
-    from . import _native
-except ImportError as error:
-    _native = None
-    _native_import_error = error
-else:
-    _native_import_error = None
 
 class Model:
-    """Python wrapper around the compiled C++ forward-pass implementation."""
+    """
+    A neural network model backed by the native C++ implementation.
+
+    The Python class handles input validation and provides a
+    user-friendly interface. Numerical computations are performed in C++.
+    """
 
     def __init__(self, config: NNConfig | None = None):
-        if _native is None:
-            raise NativeModuleError(
-                "The C++ extension could not be loaded. Build the _native CMake "
-                "target or run build_python.ps1, and check its runtime dependencies."
-            ) from _native_import_error
+        """
+        Initialize a neural network model.
 
+        Args:
+            config: Model configuration. Uses default settings if omitted.
+
+        Raises:
+            TypeError: If config is not a supported configuration.
+            NeuralNetworkError: If native model initialization fails.
+        """
         self.config = config if config is not None else NNConfig()
+
         if not isinstance(self.config, NNConfig):
             raise TypeError("config must be an NNConfig instance.")
         self.config.validate()
 
-        native_config = _native.NNConfig()
-        for field in fields(self.config):
-            setattr(native_config, field.name, getattr(self.config, field.name))
-        self._model = _native.Model(native_config)
+        try:
+            nn = require_native()
+            self._model = nn.Model(self.config.to_cpp_config())
+        except (RuntimeError, ValueError) as e:
+            raise NeuralNetworkError(
+                f"Failed to initialize the model: {e}"
+            ) from e
 
-    def forward(self, inputs: Sequence[Sequence[float]] | Sequence[float]) -> list[list[float]]:
-        values = np.asarray(inputs, dtype=np.float64)
+    def forward(self, input_data) -> list[list[float]]:
+        """
+        Perform a forward pass through the neural network.
+
+        Args:
+            input_data: Input features as a 1D or 2D array-like object.
+                A 1D input represents a single sample.
+
+        Returns:
+            A 2D list containing the output values for each sample.
+
+        Raises:
+            ShapeError: If the input dimensions do not match the model.
+            ValueError: If the input contains non-finite values.
+            NeuralNetworkError: If the native forward pass fails.
+        """
+        try:
+            values = np.asarray(input_data, dtype=np.float64)
+        except (TypeError, ValueError) as e:
+            raise ShapeError(
+                "Input must contain valid numeric values."
+            ) from e
+
+        # Allow a single sample.
         if values.ndim == 1:
             values = values.reshape(1, -1)
-        if values.ndim != 2 or values.shape[0] == 0:
-            raise ShapeError("inputs must be a non-empty one- or two-dimensional array.")
+
+        if values.ndim != 2:
+            raise ShapeError(
+                "Input must be a one-dimensional or two-dimensional array."
+            )
+
+        if values.shape[0] == 0 or values.shape[1] == 0:
+            raise ShapeError("Input cannot be empty.")
+
         if values.shape[1] != self.config.input_size:
             raise ShapeError(
-                f"input width must be {self.config.input_size}, got {values.shape[1]}."
+                f"Expected {self.config.input_size} input features, "
+                f"but received {values.shape[1]}."
             )
-        return self._model.forward(values.tolist())
+
+        if not np.isfinite(values).all():
+            raise ValueError("Input values must be finite.")
+
+        try:
+            return self._model.forward(values.tolist())
+        except (RuntimeError, ValueError) as e:
+            raise NeuralNetworkError(
+                f"Forward pass failed: {e}"
+            ) from e
+
+    def predict(self, input_data) -> list[list[float]]:
+        """
+        Generate predictions using the neural network.
+
+        Args:
+            input_data: Input features as a 1D or 2D array-like object.
+
+        Returns:
+            A 2D list containing the output values for each sample.
+
+        Note:
+            The current C++ forward pass returns raw output values.
+            These are not necessarily probabilities.
+        """
+        return self.forward(input_data)
+
+    def __repr__(self) -> str:
+        return (
+            f"Model("
+            f"input_size={self.config.input_size}, "
+            f"hidden_size={self.config.hidden_size}, "
+            f"hidden_layers={self.config.num_hidden_layers}, "
+            f"output_size={self.config.output_size}"
+            f")"
+        )
