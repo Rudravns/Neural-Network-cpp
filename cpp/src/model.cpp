@@ -62,4 +62,9 @@ void Model::forward(const Matrix &input)
     activations.push_back(current);
 }
 
+void Model::backward(const Matrix &targets)
+{
+
+}
+
 }

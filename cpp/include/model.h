@@ -22,6 +22,8 @@ struct Model
     Model(NNConfig cfg);
 
     void forward(const Matrix &input);
+
+    void backward(const Matrix &targets);
 };
 
 }
